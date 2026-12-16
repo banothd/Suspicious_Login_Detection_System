@@ -1,6 +1,7 @@
 **Suspicious Login Detection System** 
 
-– Intelligent Network Behaviour Analysis & Intrusion Detection
+Intelligent Network Behaviour Analysis & Intrusion Detection
+
 Technologies: Python | Machine Learning | XGBoost | DBSCAN
 - Developed a network traffic analysis project to distinguish normal and malicious activities.
 - Applied classification and clustering techniques to identify suspicious network behaviour.
